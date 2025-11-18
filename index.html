@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)https://tvham.com/landers/55dd151c68/index.html -->
+<html lang="en" style="--vsc-domain: &quot;tvham.com&quot;;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <script>if (localStorage.getItem('vkey')) window.location.href = '{offer_link}'; else localStorage.setItem('vkey', 'true');</script>
+        
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+        <meta name="favicon" content="public/favicon.ico">
+        <!-- Мета-теги для предотвращения кеширования -->
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+        <meta http-equiv="Pragma" content="no-cache">
+        <meta http-equiv="Expires" content="0">
+        <!-- Мета-теги для iOS -->
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+        <title>Wheel of Fortune</title>
+        <style>
+            /* Запрет выделения */
+            * {
+                user-select: none;
+                -webkit-user-select: none;
+                -ms-user-select: none;
+                -moz-user-select: none;
+            }
+
+            /* Отключение двойного тапа для зума */
+            html,
+            body {
+                touch-action: manipulation;
+                -ms-touch-action: manipulation;
+            }
+            #preloader {
+                position: fixed;
+                inset: 0;
+                z-index: 9999;
+                background-color: #1a202c;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+                transition: opacity 0.3s ease;
+            }
+
+            #preloader .spinner {
+                width: 50px;
+                height: 50px;
+                border: 3px solid #4a5568;
+                border-top: 3px solid #ecc94b;
+                border-radius: 50%;
+                animation: spin 1s linear infinite;
+            }
+
+            .loading-progress {
+                color: #ecc94b;
+                font-family: "ZCOOL KuaiLe", sans-serif;
+                font-size: 24px;
+            }
+
+            .content-hidden {
+                visibility: hidden;
+                opacity: 0;
+            }
+
+            @keyframes spin {
+                0% {
+                    transform: rotate(0deg);
+                }
+                100% {
+                    transform: rotate(360deg);
+                }
+            }
+        </style>
+        <script type="module" crossorigin="" src="./Wheel of Fortune_files/main-1.9.3-BcYZDnRP.js"></script>
+        <link rel="stylesheet" crossorigin="" href="./Wheel of Fortune_files/main-1.9.3-BUp6gvO8.css">
+    </head>
+    <body>
+        
+
+        <div id="app" class="container" data-offer-link="{offer_link}">
+            <!-- Fire Sprite -->
+            <div class="fire-sprite-animation active sprite-fire26" style="opacity: 0.5628; translate: none; rotate: none; scale: none; transform: translate3d(0px, 0px, 0px) scale(1.0398, 1.0398); filter: brightness(1.3979) contrast(1.0796) saturate(1.0796); box-shadow: none;"></div>
+            <!-- Language Selector -->
+            <div class="language-selector-container">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABsAAAAcCAYAAACQ0cTtAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAMWSURBVHgBnVZNSJVBFJ33fIlWkmiLalORZmVhtCmiiJCobdG6oGUE1b6CKIKgoCgQWoRIIQhRqxAkjBa1CAmEfpBa5EIpUMSsNN970zl9Z/zGad57Pi8cZubce+fe787MN5MxFcRam4GgsTkM24AOICP1J+Ad9EVnZ5YjcM6qvQr8sZXlru9XVSDgCsCMC96EeWBQ/YGIjrgN1FQTbBqY1yQngY+a6DqwU3wncF78OHBc/L8qxObNRgLRsB54DnCd2oEWoB+4TBOZFoF7wCOgGegEVgAPNU3RlPmajDJjaS56a+ZK5cbtGh/2/PIqea3GZ5xfqWCvVLprrLmcuuV01LPbpmCHPK5Vdi80pv9ZJfHVJZqRcheaYZXmA1ALFICtKvV7cc6nFRgFZsXlTXIs+CUjKn9BdvQ/gGPxxgWbRrPapOdnuWK9hJzwA+YN9wEC1aksbxd5WdslflXAt4rfG/BZ8c8CfkDruYGDSzLaHRhNxhY43CCBjvI74NYp2H0OhktMSvlVZbDvZeYa5+JtMUldYzIa4ebUFiK6LyYuP4Bmbm8uHoP6n8/gK9WfDRypaxAfBuSO5a9qRq3P51ywjPl/J8Z2lvFsS/8h4pJlPWeAuVCjOo9E+O3S7YvoBkusGWPkWb4xkx7YUNabWIaJ1Ed0bSYuPD7f6Nir6JsCgymTHPRqhMnlfQLzrlV3gIMmnYOhwOiB+IaA36gyHgwjie8PuD7xLdwgXGz+rrj7wiuH9a/mFxbbVNyx3JnZnN4XzHJIigkp6dgoR8cZtY3inHBnNsl2Ui3918j+xML7xCZXwmebXBPnrK51tE9VyoVfGfo7wjKiv1ncS5tcTZzvtHwnbPgusYsvT15+WXFF8e6GCC/PGpu+VWrkd8zqQjVli544EneAFcAtm7wrejXRQjCNb0rfA+SAGwrE4HUuyXIBrU2fb0eAMU1wwaYPHgY7pcR4aDuAnzZ9KNVUDOSVpsvL0JWS7WP1e6SnzHoVebKkIGFAtd22vLhE+iqVrWIGNn1+8xzuB/aY9Gjw3fIa+im7hOf3X/vCKa/zbVIiAAAAAElFTkSuQmCC" alt="globs" class="globs">
+                <select id="language-selector" class="language-selector">
+                    <option value="en">EN</option>
+                </select>
+            </div>
+
+            <!-- Man 01 -->
+            <img src="./Wheel of Fortune_files/man-1-1.9.3-Crs8tN4k.webp" alt="Man01" class="mans man-01" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+            <!-- Man 02 -->
+            <img src="./Wheel of Fortune_files/man-2-1.9.3-CYNDfak7.webp" alt="Man02" class="mans man-02" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;">
+            <!-- Wheel Section -->
+            <div class="wheel-section" style="">
+                <!-- Logo 01 -->
+                <img src="./Wheel of Fortune_files/logo01-1.9.3-BGI4Cb6n.png" alt="Logo 1" class="logo01">
+                <!-- Counter -->
+                <div class="counter" style="">
+                    <img src="./Wheel of Fortune_files/counter-1.9.3-CoDbfSzV.png" alt="Counter">
+                    <div class="counter-text">0</div>
+                </div>
+                <!-- Logo 02 -->
+                <img src="./Wheel of Fortune_files/logo02-1.9.3-BoEhPQC2.png" alt="Logo 2" class="logo02 circle-center" style="transform: translate(-50%, -50%); left: 50%; top: 50%; translate: none; rotate: none; scale: none; z-index: 65; transform-origin: 50% 50%;">
+
+                <!-- Arrow -->
+                <img src="data:image/png;base64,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" alt="Arrow" class="wheel-arrow" style="translate: none; rotate: none; scale: none; opacity: 1; transform: translate(-50%, 0%) translate(0.1953px, 0px); transform-origin: 50% 15%;">
+                <!-- Wheel -->
+                <div class="wheel-container">
+                    <img id="wheel-image" src="./Wheel of Fortune_files/wheel-1.9.3-DVtuYFUf.png" alt="Wheel" class="wheel-image" style="translate: none; rotate: none; scale: none; transform: rotate(2070deg); opacity: 1;">
+                    <img id="wheel-text-image" src="./Wheel of Fortune_files/text_wheel-1.9.3-CE3ZdU3N.png" alt="TextWheel" class="wheel-text-image" style="translate: none; rotate: none; scale: none; transform: rotate(2070deg); filter: none; opacity: 1;">
+                </div>
+                <!-- Win Sprite -->
+                <div class="wheel-sprite-animation active sprite-wl20"></div>
+                <!-- Win Text-->
+                <div class="win-text active">1500$<span class="bonus-text">+ 100FS</span></div>
+                <!-- Win Sector -->
+                <img src="./Wheel of Fortune_files/sector-1.9.3-D5Eb6ECh.png" alt="Win Sector" class="win-sector active">
+                <!-- Spin Button -->
+                
+            </div>
+        </div>
+    <script defer="" src="./Wheel of Fortune_files/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;3cb2d1c4b377431da84c6bd54ad1d014&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+
+            <div class="modal-overlay active" style="opacity: 1;">
+                <div class="modal-content" style="translate: none; rotate: none; scale: none; filter: brightness(1.3226) drop-shadow(rgba(255, 215, 0, 0.77) 0px 0px 25.5643px); opacity: 1; transform: translate(0px, 0px);">
+                    <div class="modal-win-amount"></div>
+                    <a href="https://tvham.com/landers/55dd151c68/%7Boffer_link%7D" class="modal-button"></a>
+                </div>
+            <div class="modal-particles"><div class="particle" style="left: 619.361px; top: 557.981px; width: 5.57224px; height: 5.57224px; animation-delay: 0.454796s;"></div><div class="particle" style="left: 735.81px; top: 556.34px; width: 8.99066px; height: 8.99066px; animation-delay: 0.249181s;"></div><div class="particle" style="left: 570.269px; top: 418.583px; width: 7.53588px; height: 7.53588px; animation-delay: 0.200428s;"></div><div class="particle" style="left: 783.841px; top: 370.011px; width: 9.8571px; height: 9.8571px; animation-delay: 0.226675s;"></div><div class="particle" style="left: 736.209px; top: 370.011px; width: 4.68345px; height: 4.68345px; animation-delay: 0.273513s;"></div><div class="particle" style="left: 701.737px; top: 470.595px; width: 9.4377px; height: 9.4377px; animation-delay: 0.0475804s;"></div><div class="particle" style="left: 764.199px; top: 557.981px; width: 9.76459px; height: 9.76459px; animation-delay: 0.178482s;"></div><div class="particle" style="left: 828.731px; top: 402.07px; width: 6.9463px; height: 6.9463px; animation-delay: 0.380668s;"></div><div class="particle" style="left: 683.934px; top: 557.981px; width: 6.1908px; height: 6.1908px; animation-delay: 0.0957697s;"></div><div class="particle" style="left: 715.824px; top: 354.518px; width: 4.76732px; height: 4.76732px; animation-delay: 0.0601509s;"></div><div class="particle" style="left: 679.316px; top: 602.503px; width: 9.80924px; height: 9.80924px; animation-delay: 0.340867s;"></div><div class="particle" style="left: 721.395px; top: 538.814px; width: 7.00606px; height: 7.00606px; animation-delay: 0.30348s;"></div><div class="particle" style="left: 720.449px; top: 420.566px; width: 4.96661px; height: 4.96661px; animation-delay: 0.472505s;"></div><div class="particle" style="left: 828.731px; top: 410.577px; width: 8.69726px; height: 8.69726px; animation-delay: 0.491879s;"></div><div class="particle" style="left: 764.792px; top: 566.215px; width: 5.83284px; height: 5.83284px; animation-delay: 0.451956s;"></div><div class="particle" style="left: 774.6px; top: 455.83px; width: 8.88309px; height: 8.88309px; animation-delay: 0.322746s;"></div><div class="particle" style="left: 616.059px; top: 499.346px; width: 7.60875px; height: 7.60875px; animation-delay: 0.311992s;"></div><div class="particle" style="left: 691.496px; top: 453.681px; width: 6.29223px; height: 6.29223px; animation-delay: 0.113288s;"></div><div class="particle" style="left: 693.656px; top: 557.981px; width: 9.51636px; height: 9.51636px; animation-delay: 0.231275s;"></div><div class="particle" style="left: 740.305px; top: 392.916px; width: 4.46896px; height: 4.46896px; animation-delay: 0.279703s;"></div><div class="particle" style="left: 696.077px; top: 411.923px; width: 9.71444px; height: 9.71444px; animation-delay: 0.17336s;"></div><div class="particle" style="left: 709.348px; top: 453.92px; width: 4.16523px; height: 4.16523px; animation-delay: 0.0515216s;"></div><div class="particle" style="left: 828.731px; top: 429.213px; width: 5.6774px; height: 5.6774px; animation-delay: 0.195063s;"></div><div class="particle" style="left: 722.598px; top: 510.694px; width: 4.65719px; height: 4.65719px; animation-delay: 0.175992s;"></div><div class="particle" style="left: 689.251px; top: 557.981px; width: 9.91188px; height: 9.91188px; animation-delay: 0.0374655s;"></div><div class="particle" style="left: 708.371px; top: 370.011px; width: 5.1939px; height: 5.1939px; animation-delay: 0.130878s;"></div><div class="particle" style="left: 616.71px; top: 557.981px; width: 9.41829px; height: 9.41829px; animation-delay: 0.0156987s;"></div><div class="particle" style="left: 616.461px; top: 557.981px; width: 8.65049px; height: 8.65049px; animation-delay: 0.0545593s;"></div><div class="particle" style="left: 713.876px; top: 489.905px; width: 9.64881px; height: 9.64881px; animation-delay: 0.0419869s;"></div><div class="particle" style="left: 570.269px; top: 440.777px; width: 4.87087px; height: 4.87087px; animation-delay: 0.337622s;"></div></div></div>
+        </body></html>
